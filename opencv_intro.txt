@@ -1,0 +1,24 @@
+1. What is OpenCV, and why is it used?
+OpenCV (Open Source Computer Vision Library) is an open-source library for computer vision, image processing, 
+and machine learning tasks. It is used to enable machines to understand and process visual data from the real world.
+
+2. 5 real-world use cases of OpenCV in AI:
+- Face detection for security systems.
+- Automatic license plate recognition.
+- Object tracking in sports analytics.
+- Medical image analysis (e.g., tumor detection).
+- Gesture recognition for human-computer interaction.
+
+3. 3 industries where OpenCV is applied:
+- Healthcare
+- Automotive
+- Retail
+
+4. Difference between OpenCV and a deep learning model like CNN:
+OpenCV provides tools and algorithms for image/video processing and traditional computer vision methods, 
+while a CNN (Convolutional Neural Network) is a deep learning model that learns visual patterns from data 
+for tasks like classification and object detection.
+
+5. What is a Haar Cascade?
+A Haar Cascade is a machine learning-based object detection method in OpenCV that uses a set of simple 
+features trained with positive and negative images to detect objects quickly.
